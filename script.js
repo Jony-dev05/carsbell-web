@@ -1,0 +1,39 @@
+// ====== CONFIGURACIÓN: cambia el número aquí y se actualiza en toda la página ======
+// Formato: código de país + número, sin + ni espacios. (Ahora: número de prueba)
+const WHATSAPP = "50371959893";
+// ====================================================================================
+
+document.documentElement.classList.add("js");
+
+// Links de WhatsApp con mensaje prellenado (data-wa="mensaje")
+document.querySelectorAll("[data-wa]").forEach(a => {
+  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(a.dataset.wa)}`;
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+// Botón de llamar
+document.querySelectorAll("[data-tel]").forEach(a => a.href = `tel:+${WHATSAPP}`);
+
+// Menú en celular
+const btn = document.querySelector(".menu-btn");
+const menu = document.getElementById("menu");
+btn.addEventListener("click", () => {
+  const abierto = menu.classList.toggle("abierto");
+  btn.setAttribute("aria-expanded", abierto);
+});
+menu.addEventListener("click", e => {
+  if (e.target.tagName === "A") {
+    menu.classList.remove("abierto");
+    btn.setAttribute("aria-expanded", "false");
+  }
+});
+
+// Tablero de traslados: las filas aparecen una vez al llegar a la sección
+const board = document.querySelector(".board");
+new IntersectionObserver((entradas, obs) => {
+  if (entradas[0].isIntersecting) {
+    board.classList.add("visto");
+    obs.disconnect();
+  }
+}, { threshold: 0.25 }).observe(board);
