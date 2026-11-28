@@ -29,11 +29,13 @@ menu.addEventListener("click", e => {
   }
 });
 
-// Tablero de traslados: las filas aparecen una vez al llegar a la sección
+// Tablero de traslados (solo en la página principal): las filas aparecen una vez
 const board = document.querySelector(".board");
-new IntersectionObserver((entradas, obs) => {
-  if (entradas[0].isIntersecting) {
-    board.classList.add("visto");
-    obs.disconnect();
-  }
-}, { threshold: 0.25 }).observe(board);
+if (board) {
+  new IntersectionObserver((entradas, obs) => {
+    if (entradas[0].isIntersecting) {
+      board.classList.add("visto");
+      obs.disconnect();
+    }
+  }, { threshold: 0.25 }).observe(board);
+}
