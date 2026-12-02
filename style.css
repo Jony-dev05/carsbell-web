@@ -144,7 +144,8 @@ footer a{color:#fff}
 .galeria img:first-child:nth-last-child(3){grid-column:1/-1;aspect-ratio:2/1}
 .incluye{padding-top:2rem}
 .checks.no svg{color:#b44a3a}
-.cta-final{text-align:left}
+.cta-final{text-align:center}
+.cta-final .acciones{justify-content:center}
 .ver{display:inline-block;font-weight:700;color:var(--lago);text-decoration:none}
 .ver:hover{text-decoration:underline}
 @media (max-width:820px){
