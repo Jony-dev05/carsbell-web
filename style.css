@@ -95,7 +95,7 @@ h3{font-size:1.2rem;font-weight:700}
 .contacto{background:var(--noche);color:#fff}
 .contacto .lead{color:#c5d6e3}
 .contacto iframe{width:100%;height:320px;border:0;border-radius:14px}
-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem 5%;background:#071626;color:#9fb4c5;font-size:.92rem}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem 5% 5.5rem;background:#071626;color:#9fb4c5;font-size:.92rem}
 footer a{color:#fff}
 .flota-wa{position:fixed;right:1.1rem;bottom:1.1rem;z-index:40;display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3)}
 .flota-wa svg{width:1.9rem;height:1.9rem}
@@ -111,10 +111,6 @@ footer a{color:#fff}
   .flota-wa{width:3.1rem;height:3.1rem;right:.9rem;bottom:.9rem}
   .flota-wa svg{width:1.7rem;height:1.7rem}
   
-  /* Espacio al footer */
-  footer {
-    padding-bottom: 6rem; /* Ajusta este número si es necesario */
-  }
 
   .menu-btn{display:block}
   .top nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.6rem 5% 1.2rem;background:var(--noche)}

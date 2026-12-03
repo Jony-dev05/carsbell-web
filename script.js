@@ -1,6 +1,8 @@
 // ====== CONFIGURACIÓN: el número aquí y se actualiza en toda la página ======
 // Formato: código de país + número, sin + ni espacios.
 const WHATSAPP = "50379636160";
+// Número para el botón "Llamar ahora" (ahora es el mismo; cámbialo si usas otro)
+const TELEFONO = "50379636160";
 // ====================================================================================
 
 document.documentElement.classList.add("js");
@@ -13,7 +15,7 @@ document.querySelectorAll("[data-wa]").forEach(a => {
 });
 
 // Botón de llamar
-document.querySelectorAll("[data-tel]").forEach(a => a.href = `tel:+${WHATSAPP}`);
+document.querySelectorAll("[data-tel]").forEach(a => a.href = `tel:+${TELEFONO}`);
 
 // Menú en celular
 const btn = document.querySelector(".menu-btn");
